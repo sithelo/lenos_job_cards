@@ -4,7 +4,7 @@ import LayoutSwitcher from '@/layouts/layout-switcher';
 import AppDirection from '@/layouts/settings/app-direction';
 import ColorOptions from '@/layouts/settings/color-options';
 import ThemeSwitcher from '@/layouts/settings/theme-switcher';
-import EnvatoIcon from '@core/components/icons/envato';
+import EnvatoIcon from '@/shared/components/icons/envato';
 import { Button } from 'rizzui';
 
 export default function SettingsDrawer() {

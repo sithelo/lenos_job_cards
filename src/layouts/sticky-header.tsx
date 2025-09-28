@@ -1,8 +1,8 @@
 'use client';
 
-import cn from '@core/utils/class-names';
-import { useIsMounted } from '@core/hooks/use-is-mounted';
-import { useWindowScroll } from '@core/hooks/use-window-scroll';
+import cn from '@/shared/utils/class-names';
+import { useIsMounted } from '@/shared/hooks/use-is-mounted';
+import { useWindowScroll } from '@/shared/hooks/use-window-scroll';
 
 type StickyHeaderProps = {
   className?: string;

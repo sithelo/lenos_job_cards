@@ -2,7 +2,7 @@
 
 import { PiXBold } from 'react-icons/pi';
 import { Title, ActionIcon } from 'rizzui';
-import cn from '@core/utils/class-names';
+import cn from '@/shared/utils/class-names';
 
 export default function DrawerHeader({ onClose }: { onClose: () => void }) {
   return (

@@ -1,8 +1,8 @@
 'use client';
 import React, { Fragment } from 'react';
 import { useNavMenu } from './nav-menu-context';
-import cn from '@core/utils/class-names';
-import { useClientWidth } from '@core/hooks/use-client-width';
+import cn from '@/shared/utils/class-names';
+import { useClientWidth } from '@/shared/hooks/use-client-width';
 import type {
   ContentWrapperRounded,
   ContentWrapperShadow,

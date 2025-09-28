@@ -21,8 +21,10 @@
     "paths": {
       "@/*": ["src/*"],
       "@public/*": ["public/*"],
-      "@shared/*": ["src/app/shared*"],
-      "@core/*": ["src/core/*"]
+      "@core/*": ["src/core/*"],
+      "@/domains/*": ["src/domains/*"],
+      "@/shared/*": ["src/shared/*"],
+      "@/infrastructure/*": ["src/infrastructure/*"]
     },
     "plugins": [
       {

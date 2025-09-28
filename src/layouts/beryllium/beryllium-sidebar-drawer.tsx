@@ -1,9 +1,9 @@
 'use client';
 
 import { berylliumSidebarMenuItems } from '@/layouts/beryllium/beryllium-sidebar-menu-items';
-import StatusBadge from '@core/components/get-status-badge';
-import Logo from '@core/components/logo';
-import cn from '@core/utils/class-names';
+import StatusBadge from '@/shared/components/get-status-badge';
+import Logo from '@/shared/components/logo';
+import cn from '@/shared/utils/class-names';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Fragment } from 'react';

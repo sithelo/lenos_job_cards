@@ -1,4 +1,4 @@
-import { formatDate } from '@core/utils/format-date';
+import { formatDate } from '@/shared/utils/format-date';
 import { Html } from '@react-email/html';
 import { Body } from '@react-email/body';
 import { Container } from '@react-email/container';

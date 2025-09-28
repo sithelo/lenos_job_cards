@@ -1,5 +1,5 @@
-import { routes } from "@core/config/routes";
-import { DUMMY_ID } from "@core/config/constants";
+import { routes } from "@/infrastructure/config/routes";
+import { DUMMY_ID } from "@/infrastructure/config/constants";
 
 // Note: do not add href in the label object, it is rendering as label
 export const pageLinks = [
